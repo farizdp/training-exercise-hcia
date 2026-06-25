@@ -1,0 +1,56 @@
+[
+  {
+    "key": "ai-overview",
+    "title": "AI Overview",
+    "weight": 10,
+    "blurb": "Foundations of AI: history, major schools, types, ecosystem, technologies (NLP, CV, Foundation Models), DeepSeek, Huawei AI solutions."
+  },
+  {
+    "key": "machine-learning",
+    "title": "Machine Learning Overview",
+    "weight": 20,
+    "blurb": "ML types (supervised, unsupervised, semi-supervised, reinforcement), the ML pipeline, key algorithms, gradient descent, regularization, model evaluation."
+  },
+  {
+    "key": "deep-learning",
+    "title": "Deep Learning Overview",
+    "weight": 20,
+    "blurb": "Perceptrons, fully-connected networks, activation functions, CNNs, RNNs/LSTM, Transformers, attention, Foundation Models (GPT, BERT, MoE)."
+  },
+  {
+    "key": "frameworks",
+    "title": "Mainstream AI Development Frameworks",
+    "weight": 18,
+    "blurb": "Computational graphs (static vs dynamic), PyTorch basics, MindSpore basics, LeNet implementation, AI application development workflow."
+  },
+  {
+    "key": "mindspore",
+    "title": "Huawei AI Development Framework MindSpore",
+    "weight": 3,
+    "blurb": "MindSpore architecture, auto-differentiation, Graph-Kernel fusion, and native support for Ascend hardware."
+  },
+  {
+    "key": "atlas",
+    "title": "Huawei AI Computing Platform Atlas",
+    "weight": 5,
+    "blurb": "Ascend AI processors (Davinci core), Atlas hardware product line, compute power for training and inference."
+  },
+  {
+    "key": "smart-devices",
+    "title": "Huawei Open AI Platform for Smart Devices",
+    "weight": 2,
+    "blurb": "HiAI Foundation, device-edge-cloud collaboration, on-device AI inference for consumer devices."
+  },
+  {
+    "key": "cloud-ei",
+    "title": "Huawei Cloud Enterprise Intelligence (EI) Application Platform",
+    "weight": 5,
+    "blurb": "ModelArts, ExeML, AI Gallery, cloud AI services; end-to-end model training and deployment on Huawei Cloud."
+  },
+  {
+    "key": "experiment",
+    "title": "Comprehensive AI Experiment",
+    "weight": 17,
+    "blurb": "End-to-end practical: data prep, MindSpore/PyTorch model coding, training, evaluation, LeNet on MNIST, transfer learning concepts."
+  }
+]

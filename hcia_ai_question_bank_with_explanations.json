@@ -1,0 +1,936 @@
+{
+  "metadata": {
+    "title": "HCIA-AI Practice Question Bank",
+    "exam": "Huawei Certified ICT Associate - Artificial Intelligence",
+    "language": "English",
+    "total_questions": 60,
+    "source_files": [
+      "Content Material.md",
+      "Exam Details.md",
+      "Huawei Certified ICT Associate - Artificial Intelligence.md"
+    ],
+    "question_types": [
+      "single_answer",
+      "multiple_answer",
+      "true_false",
+      "short_answer",
+      "drag_and_drop_ordering",
+      "drag_and_drop_matching"
+    ],
+    "note": "Practice questions generated from the uploaded outline, exam details, and training material. This is not an official Huawei exam dump."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "domain": "AI Overview",
+      "type": "single_answer",
+      "question": "Which statement best describes Artificial Intelligence?",
+      "options": {
+        "A": "A method for storing large datasets",
+        "B": "A technology that enables machines to simulate human intelligence",
+        "C": "A programming language for automation",
+        "D": "A hardware architecture for cloud computing"
+      },
+      "correct_answer": "B",
+      "explanation": "Artificial Intelligence refers to technologies that allow machines or computer systems to simulate aspects of human intelligence, such as perception, reasoning, learning, and decision-making."
+    },
+    {
+      "id": 2,
+      "domain": "AI Overview",
+      "type": "single_answer",
+      "question": "What is the correct relationship among AI, Machine Learning, and Deep Learning?",
+      "options": {
+        "A": "AI ⊂ ML ⊂ DL",
+        "B": "DL ⊂ ML ⊂ AI",
+        "C": "ML ⊂ DL ⊂ AI",
+        "D": "AI, ML, and DL are unrelated"
+      },
+      "correct_answer": "B",
+      "explanation": "Deep Learning is a subset of Machine Learning, and Machine Learning is a subset of Artificial Intelligence. Therefore, the relationship is DL ⊂ ML ⊂ AI."
+    },
+    {
+      "id": 3,
+      "domain": "AI Overview",
+      "type": "single_answer",
+      "question": "Which of the following is one of the three key elements for AI development?",
+      "options": {
+        "A": "Blockchain",
+        "B": "Data",
+        "C": "Firewall",
+        "D": "HTML"
+      },
+      "correct_answer": "B",
+      "explanation": "The three basic elements for AI development are data, computing power, and algorithms. Data is used to train and evaluate AI models."
+    },
+    {
+      "id": 4,
+      "domain": "AI Overview",
+      "type": "single_answer",
+      "question": "Which AI school is mainly related to neural networks?",
+      "options": {
+        "A": "Symbolism",
+        "B": "Connectionism",
+        "C": "Behaviorism",
+        "D": "Determinism"
+      },
+      "correct_answer": "B",
+      "explanation": "Connectionism focuses on models inspired by biological neural networks. Modern neural networks and deep learning are strongly related to this school."
+    },
+    {
+      "id": 5,
+      "domain": "AI Technologies",
+      "type": "single_answer",
+      "question": "Which field is mainly used for image classification, object detection, and image segmentation?",
+      "options": {
+        "A": "NLP",
+        "B": "Computer Vision",
+        "C": "Speech Processing",
+        "D": "Knowledge Graph"
+      },
+      "correct_answer": "B",
+      "explanation": "Computer Vision focuses on helping computers understand and process visual information, including images and videos."
+    },
+    {
+      "id": 6,
+      "domain": "AI Technologies",
+      "type": "single_answer",
+      "question": "Which of the following is an example of Natural Language Processing?",
+      "options": {
+        "A": "Object tracking",
+        "B": "Text classification",
+        "C": "Image segmentation",
+        "D": "Video rendering"
+      },
+      "correct_answer": "B",
+      "explanation": "Text classification is an NLP task where text is categorized into predefined classes, such as spam detection or sentiment classification."
+    },
+    {
+      "id": 7,
+      "domain": "Machine Learning Overview",
+      "type": "single_answer",
+      "question": "In supervised learning, the training data usually contains:",
+      "options": {
+        "A": "Only unlabeled data",
+        "B": "Labeled input-output pairs",
+        "C": "Only random noise",
+        "D": "No target variable"
+      },
+      "correct_answer": "B",
+      "explanation": "Supervised learning uses labeled data, meaning each training example has an input and a known target output."
+    },
+    {
+      "id": 8,
+      "domain": "Machine Learning Overview",
+      "type": "single_answer",
+      "question": "Which problem type predicts continuous numerical values?",
+      "options": {
+        "A": "Classification",
+        "B": "Regression",
+        "C": "Clustering",
+        "D": "Association rule mining"
+      },
+      "correct_answer": "B",
+      "explanation": "Regression is used when the target variable is continuous, such as predicting price, revenue, temperature, or demand."
+    },
+    {
+      "id": 9,
+      "domain": "Machine Learning Overview",
+      "type": "single_answer",
+      "question": "Which algorithm is commonly used for clustering?",
+      "options": {
+        "A": "Linear Regression",
+        "B": "Logistic Regression",
+        "C": "k-Means",
+        "D": "Naive Bayes"
+      },
+      "correct_answer": "C",
+      "explanation": "k-Means is an unsupervised learning algorithm used to group data points into clusters based on similarity."
+    },
+    {
+      "id": 10,
+      "domain": "Machine Learning Overview",
+      "type": "single_answer",
+      "question": "What is overfitting?",
+      "options": {
+        "A": "A model performs well on training data but poorly on unseen data",
+        "B": "A model has no parameters",
+        "C": "A model cannot learn from training data",
+        "D": "A model has high prediction speed"
+      },
+      "correct_answer": "A",
+      "explanation": "Overfitting occurs when a model memorizes training data too closely and fails to generalize to new or unseen data."
+    },
+    {
+      "id": 11,
+      "domain": "Machine Learning Overview",
+      "type": "single_answer",
+      "question": "Which method is used to evaluate model generalization by splitting data into multiple folds?",
+      "options": {
+        "A": "Grid Search",
+        "B": "Cross-Validation",
+        "C": "Dropout",
+        "D": "Pooling"
+      },
+      "correct_answer": "B",
+      "explanation": "Cross-validation evaluates model performance by splitting data into multiple training and validation folds, helping estimate generalization."
+    },
+    {
+      "id": 12,
+      "domain": "Machine Learning Overview",
+      "type": "single_answer",
+      "question": "Which algorithm is commonly used for binary classification?",
+      "options": {
+        "A": "Logistic Regression",
+        "B": "k-Means",
+        "C": "PCA",
+        "D": "Apriori"
+      },
+      "correct_answer": "A",
+      "explanation": "Logistic Regression is commonly used for binary classification problems, such as yes/no or positive/negative prediction."
+    },
+    {
+      "id": 13,
+      "domain": "Machine Learning Overview",
+      "type": "single_answer",
+      "question": "Which of the following is a hyperparameter?",
+      "options": {
+        "A": "Learned weight in a neural network",
+        "B": "Learning rate",
+        "C": "Bias term after training",
+        "D": "Model prediction output"
+      },
+      "correct_answer": "B",
+      "explanation": "A hyperparameter is set before or during training and is not directly learned from data. Learning rate is a common hyperparameter."
+    },
+    {
+      "id": 14,
+      "domain": "Machine Learning Overview",
+      "type": "single_answer",
+      "question": "What is the main purpose of gradient descent?",
+      "options": {
+        "A": "To reduce the loss function",
+        "B": "To increase data size",
+        "C": "To encrypt training data",
+        "D": "To remove all features"
+      },
+      "correct_answer": "A",
+      "explanation": "Gradient descent updates model parameters in the direction that reduces the loss function."
+    },
+    {
+      "id": 15,
+      "domain": "Deep Learning Overview",
+      "type": "single_answer",
+      "question": "What is the function of an activation function in a neural network?",
+      "options": {
+        "A": "To add nonlinearity",
+        "B": "To store data",
+        "C": "To compress images",
+        "D": "To define file format"
+      },
+      "correct_answer": "A",
+      "explanation": "Activation functions introduce nonlinearity, allowing neural networks to learn complex patterns beyond simple linear relationships."
+    },
+    {
+      "id": 16,
+      "domain": "Deep Learning Overview",
+      "type": "single_answer",
+      "question": "Which activation function is commonly used in hidden layers of deep neural networks?",
+      "options": {
+        "A": "ReLU",
+        "B": "SoftMax",
+        "C": "SQL",
+        "D": "XML"
+      },
+      "correct_answer": "A",
+      "explanation": "ReLU is widely used in hidden layers because it is computationally efficient and helps reduce vanishing gradient issues compared with sigmoid or tanh."
+    },
+    {
+      "id": 17,
+      "domain": "Deep Learning Overview",
+      "type": "single_answer",
+      "question": "In a CNN, what is the main function of a convolutional layer?",
+      "options": {
+        "A": "Extract local features from input data",
+        "B": "Translate text",
+        "C": "Store labels",
+        "D": "Encrypt model parameters"
+      },
+      "correct_answer": "A",
+      "explanation": "A convolutional layer applies filters or kernels to extract local features such as edges, shapes, and patterns from images."
+    },
+    {
+      "id": 18,
+      "domain": "Deep Learning Overview",
+      "type": "single_answer",
+      "question": "Which neural network architecture is commonly used for sequence data?",
+      "options": {
+        "A": "CNN",
+        "B": "RNN",
+        "C": "Decision Tree",
+        "D": "k-Means"
+      },
+      "correct_answer": "B",
+      "explanation": "RNNs are designed to process sequential data by maintaining information from previous time steps."
+    },
+    {
+      "id": 19,
+      "domain": "Deep Learning Overview",
+      "type": "single_answer",
+      "question": "What problem does LSTM mainly help address in RNNs?",
+      "options": {
+        "A": "Vanishing gradient problem",
+        "B": "Image resolution problem",
+        "C": "Data duplication problem",
+        "D": "Hardware overheating problem"
+      },
+      "correct_answer": "A",
+      "explanation": "LSTM networks use gates to preserve important information over long sequences, helping reduce the vanishing gradient problem."
+    },
+    {
+      "id": 20,
+      "domain": "Deep Learning Overview",
+      "type": "single_answer",
+      "question": "Which mechanism is the foundation of Transformer architecture?",
+      "options": {
+        "A": "Backtracking",
+        "B": "Attention",
+        "C": "Pooling",
+        "D": "Bagging"
+      },
+      "correct_answer": "B",
+      "explanation": "Transformers are built around attention mechanisms, especially self-attention, which allows the model to capture relationships between tokens."
+    },
+    {
+      "id": 21,
+      "domain": "Foundation Models",
+      "type": "single_answer",
+      "question": "BERT is mainly based on which Transformer structure?",
+      "options": {
+        "A": "Encoder-only",
+        "B": "Decoder-only",
+        "C": "CNN-only",
+        "D": "RNN-only"
+      },
+      "correct_answer": "A",
+      "explanation": "BERT is an encoder-only Transformer model, commonly used for understanding tasks such as classification and question answering."
+    },
+    {
+      "id": 22,
+      "domain": "Foundation Models",
+      "type": "single_answer",
+      "question": "GPT models are mainly based on which Transformer structure?",
+      "options": {
+        "A": "Encoder-only",
+        "B": "Decoder-only",
+        "C": "CNN-only",
+        "D": "Decision tree"
+      },
+      "correct_answer": "B",
+      "explanation": "GPT models are decoder-only Transformer models, commonly used for autoregressive text generation."
+    },
+    {
+      "id": 23,
+      "domain": "Mainstream AI Development Frameworks",
+      "type": "single_answer",
+      "question": "What is a computational graph used for in AI frameworks?",
+      "options": {
+        "A": "Representing computations and dependencies",
+        "B": "Designing database tables",
+        "C": "Encrypting user data",
+        "D": "Creating cloud accounts"
+      },
+      "correct_answer": "A",
+      "explanation": "A computational graph represents operations and dependencies between variables, making it easier for frameworks to perform automatic differentiation and optimization."
+    },
+    {
+      "id": 24,
+      "domain": "Huawei AI Development Framework MindSpore",
+      "type": "single_answer",
+      "question": "Which AI framework is strongly associated with Huawei?",
+      "options": {
+        "A": "MindSpore",
+        "B": "Laravel",
+        "C": "Django",
+        "D": "Spring Boot"
+      },
+      "correct_answer": "A",
+      "explanation": "MindSpore is Huawei's AI development framework. Laravel, Django, and Spring Boot are general web application frameworks."
+    },
+    {
+      "id": 25,
+      "domain": "Huawei Cloud Enterprise Intelligence Application Platform",
+      "type": "single_answer",
+      "question": "Which Huawei cloud platform is used to build, train, and deploy AI models?",
+      "options": {
+        "A": "ModelArts",
+        "B": "OBS only",
+        "C": "GaussDB only",
+        "D": "CloudIDE only"
+      },
+      "correct_answer": "A",
+      "explanation": "ModelArts is Huawei Cloud's AI development platform for building, training, deploying, and managing machine learning models."
+    },
+    {
+      "id": 26,
+      "domain": "AI Technologies",
+      "type": "multiple_answer",
+      "question": "Which of the following are major AI technical directions? Choose all that apply.",
+      "options": {
+        "A": "Computer Vision",
+        "B": "Natural Language Processing",
+        "C": "Speech Processing",
+        "D": "Spreadsheet formatting"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Computer Vision, Natural Language Processing, and Speech Processing are major AI technical directions. Spreadsheet formatting is not an AI technical direction."
+    },
+    {
+      "id": 27,
+      "domain": "AI Technologies",
+      "type": "multiple_answer",
+      "question": "Which are common NLP tasks? Choose all that apply.",
+      "options": {
+        "A": "Text classification",
+        "B": "Sequence labeling",
+        "C": "Text generation",
+        "D": "Image pooling"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Text classification, sequence labeling, and text generation are NLP tasks. Image pooling belongs to computer vision or CNN processing, not NLP."
+    },
+    {
+      "id": 28,
+      "domain": "AI Technologies",
+      "type": "multiple_answer",
+      "question": "Which are common Computer Vision tasks? Choose all that apply.",
+      "options": {
+        "A": "Object detection",
+        "B": "Image segmentation",
+        "C": "OCR",
+        "D": "SQL indexing"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Object detection, image segmentation, and OCR are common Computer Vision tasks. SQL indexing is a database concept."
+    },
+    {
+      "id": 29,
+      "domain": "Machine Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which are types of machine learning? Choose all that apply.",
+      "options": {
+        "A": "Supervised learning",
+        "B": "Unsupervised learning",
+        "C": "Reinforcement learning",
+        "D": "Manual learning"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Common types of machine learning include supervised learning, unsupervised learning, semi-supervised learning, and reinforcement learning. Manual learning is not a standard ML category."
+    },
+    {
+      "id": 30,
+      "domain": "Machine Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which are typical steps in a machine learning process? Choose all that apply.",
+      "options": {
+        "A": "Data preparation",
+        "B": "Feature extraction and selection",
+        "C": "Model training",
+        "D": "Model deployment and iteration"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "A standard machine learning process includes data preparation, preprocessing, feature engineering, model training, evaluation, deployment, and feedback iteration."
+    },
+    {
+      "id": 31,
+      "domain": "Machine Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which are common data preprocessing activities? Choose all that apply.",
+      "options": {
+        "A": "Data cleansing",
+        "B": "Handling missing values",
+        "C": "Data standardization",
+        "D": "Randomly deleting all labels"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Data preprocessing includes cleaning data, handling missing values, correcting errors, merging data, and standardizing formats. Randomly deleting all labels would damage a supervised learning dataset."
+    },
+    {
+      "id": 32,
+      "domain": "Machine Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which are feature selection methods? Choose all that apply.",
+      "options": {
+        "A": "Filter",
+        "B": "Wrapper",
+        "C": "Embedded",
+        "D": "Decoder"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Filter, wrapper, and embedded methods are common feature selection approaches. Decoder is not a feature selection method."
+    },
+    {
+      "id": 33,
+      "domain": "Machine Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which are common machine learning algorithms? Choose all that apply.",
+      "options": {
+        "A": "Decision Tree",
+        "B": "Support Vector Machine",
+        "C": "Naive Bayes",
+        "D": "HTML Parser"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Decision Tree, Support Vector Machine, and Naive Bayes are common machine learning algorithms. HTML Parser is used for parsing web documents."
+    },
+    {
+      "id": 34,
+      "domain": "Machine Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which are ensemble learning methods? Choose all that apply.",
+      "options": {
+        "A": "Random Forest",
+        "B": "Gradient Boosted Decision Tree",
+        "C": "Bagging",
+        "D": "One-hot encoding"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Random Forest, Gradient Boosted Decision Tree, and Bagging are ensemble methods. One-hot encoding is a feature encoding technique."
+    },
+    {
+      "id": 35,
+      "domain": "Deep Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which are common activation functions? Choose all that apply.",
+      "options": {
+        "A": "Sigmoid",
+        "B": "Tanh",
+        "C": "ReLU",
+        "D": "Dropout"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Sigmoid, Tanh, and ReLU are activation functions. Dropout is a regularization technique, not an activation function."
+    },
+    {
+      "id": 36,
+      "domain": "Deep Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which techniques can help reduce overfitting? Choose all that apply.",
+      "options": {
+        "A": "L1 regularization",
+        "B": "L2 regularization",
+        "C": "Dropout",
+        "D": "Early stopping"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "L1 regularization, L2 regularization, dropout, and early stopping are all commonly used to reduce overfitting."
+    },
+    {
+      "id": 37,
+      "domain": "Deep Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which are common optimizers in deep learning? Choose all that apply.",
+      "options": {
+        "A": "Momentum",
+        "B": "AdaGrad",
+        "C": "RMSProp",
+        "D": "Adam"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "explanation": "Momentum, AdaGrad, RMSProp, and Adam are common optimization algorithms used in neural network training."
+    },
+    {
+      "id": 38,
+      "domain": "Deep Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which are key components of an LSTM? Choose all that apply.",
+      "options": {
+        "A": "Forget gate",
+        "B": "Input gate",
+        "C": "Output gate",
+        "D": "Pooling gate"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "LSTM uses forget, input, and output gates to control information flow. Pooling gate is not a standard LSTM component."
+    },
+    {
+      "id": 39,
+      "domain": "Deep Learning Overview",
+      "type": "multiple_answer",
+      "question": "Which statements about Transformer are correct? Choose all that apply.",
+      "options": {
+        "A": "It uses attention mechanisms",
+        "B": "It is widely used in foundation models",
+        "C": "It can process sequences efficiently",
+        "D": "It must always use convolutional layers"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "Transformers use attention, are the basis of many foundation models, and process sequences efficiently. They do not require convolutional layers."
+    },
+    {
+      "id": 40,
+      "domain": "Huawei AI Solutions",
+      "type": "multiple_answer",
+      "question": "Which Huawei-related AI technologies/platforms appear in the HCIA-AI scope? Choose all that apply.",
+      "options": {
+        "A": "MindSpore",
+        "B": "Atlas",
+        "C": "ModelArts",
+        "D": "Photoshop"
+      },
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "explanation": "MindSpore, Atlas, and ModelArts are Huawei-related AI technologies/platforms in the HCIA-AI scope. Photoshop is an image editing tool, not part of Huawei's AI platform."
+    },
+    {
+      "id": 41,
+      "domain": "AI Overview",
+      "type": "true_false",
+      "question": "Weak AI is designed to perform specific tasks rather than possess general human intelligence.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "True",
+      "explanation": "Weak AI, also called narrow AI, is designed for specific tasks such as image recognition, translation, or recommendation."
+    },
+    {
+      "id": 42,
+      "domain": "AI Overview",
+      "type": "true_false",
+      "question": "Deep learning is a subset of machine learning.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "True",
+      "explanation": "Deep learning is a specialized area of machine learning that uses neural networks with multiple layers."
+    },
+    {
+      "id": 43,
+      "domain": "Machine Learning Overview",
+      "type": "true_false",
+      "question": "In classification, the output is usually a category or class label.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "True",
+      "explanation": "Classification predicts discrete class labels, such as spam/not spam or positive/negative."
+    },
+    {
+      "id": 44,
+      "domain": "Machine Learning Overview",
+      "type": "true_false",
+      "question": "k-Means is mainly used for supervised classification.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "False",
+      "explanation": "k-Means is an unsupervised clustering algorithm. It groups unlabeled data based on similarity."
+    },
+    {
+      "id": 45,
+      "domain": "Machine Learning Overview",
+      "type": "true_false",
+      "question": "A good model should generalize well to unseen data.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "True",
+      "explanation": "Generalization means a model performs well on new data, not just the training dataset."
+    },
+    {
+      "id": 46,
+      "domain": "Deep Learning Overview",
+      "type": "true_false",
+      "question": "SoftMax is commonly used to convert outputs into class probabilities.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "True",
+      "explanation": "SoftMax converts raw output scores into probabilities across multiple classes, commonly used in classification output layers."
+    },
+    {
+      "id": 47,
+      "domain": "Deep Learning Overview",
+      "type": "true_false",
+      "question": "CNNs are mainly designed for sequential text generation.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "False",
+      "explanation": "CNNs are mainly used for spatial data such as images. RNNs and Transformers are more commonly used for sequence and text generation tasks."
+    },
+    {
+      "id": 48,
+      "domain": "Deep Learning Overview",
+      "type": "true_false",
+      "question": "RNNs can be used for sequence-to-sequence tasks such as machine translation.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "True",
+      "explanation": "RNN-based encoder-decoder models can process input sequences and generate output sequences, such as translation from one language to another."
+    },
+    {
+      "id": 49,
+      "domain": "Deep Learning Overview",
+      "type": "true_false",
+      "question": "Dropout is a regularization method used to reduce overfitting.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "True",
+      "explanation": "Dropout randomly disables some neurons during training, forcing the network to learn more robust features and reducing overfitting."
+    },
+    {
+      "id": 50,
+      "domain": "AI Application Development Process",
+      "type": "true_false",
+      "question": "Model deployment is not part of the AI application development process.",
+      "options": {
+        "True": "True",
+        "False": "False"
+      },
+      "correct_answer": "False",
+      "explanation": "Model deployment is part of the AI application development process. After training and evaluation, the model needs to be integrated into an application or system."
+    },
+    {
+      "id": 51,
+      "domain": "AI Overview",
+      "type": "short_answer",
+      "question": "Name the three basic elements required for AI development.",
+      "correct_answer": [
+        "Data",
+        "Computing power",
+        "Algorithms"
+      ],
+      "explanation": "AI systems require data for learning, algorithms for modeling and decision-making, and computing power to process data and train models."
+    },
+    {
+      "id": 52,
+      "domain": "Machine Learning Overview",
+      "type": "short_answer",
+      "question": "What is the main difference between supervised and unsupervised learning?",
+      "correct_answer": "Supervised learning uses labeled data, while unsupervised learning uses unlabeled data to discover patterns.",
+      "explanation": "In supervised learning, the model learns from examples with known answers. In unsupervised learning, the model finds structure or groups in data without target labels."
+    },
+    {
+      "id": 53,
+      "domain": "Deep Learning Overview",
+      "type": "short_answer",
+      "question": "What is the purpose of a loss function in neural network training?",
+      "correct_answer": "To measure the difference between the model prediction and the actual target.",
+      "explanation": "The loss function provides a numerical signal that tells the model how wrong its predictions are. Training aims to minimize this loss."
+    },
+    {
+      "id": 54,
+      "domain": "Machine Learning Overview",
+      "type": "short_answer",
+      "question": "Mention two common causes or symptoms related to poor model generalization.",
+      "correct_answer": [
+        "Overfitting",
+        "High variance",
+        "Underfitting",
+        "High bias",
+        "Poor validation performance"
+      ],
+      "explanation": "Poor generalization may happen when the model is too complex and overfits, or too simple and underfits. High bias and high variance are common error sources."
+    },
+    {
+      "id": 55,
+      "domain": "Huawei Cloud Enterprise Intelligence Application Platform",
+      "type": "short_answer",
+      "question": "What is the role of ModelArts in Huawei’s AI ecosystem?",
+      "correct_answer": "ModelArts supports building, training, optimizing, deploying, and managing AI models.",
+      "explanation": "ModelArts is Huawei Cloud's AI development platform, helping users manage the machine learning lifecycle from development to deployment."
+    },
+    {
+      "id": 56,
+      "domain": "Comprehensive AI Experiment",
+      "type": "drag_and_drop_ordering",
+      "question": "Arrange the machine learning process in the correct order.",
+      "items": {
+        "A": "Model evaluation",
+        "B": "Data preparation",
+        "C": "Model deployment and integration",
+        "D": "Model training",
+        "E": "Feature extraction and selection",
+        "F": "Feedback and iteration"
+      },
+      "correct_answer": [
+        "B",
+        "E",
+        "D",
+        "A",
+        "C",
+        "F"
+      ],
+      "explanation": "The typical ML workflow starts with data preparation, then feature extraction and selection, model training, model evaluation, deployment, and finally feedback and iteration."
+    },
+    {
+      "id": 57,
+      "domain": "AI Technologies",
+      "type": "drag_and_drop_matching",
+      "question": "Match each task with the correct AI field.",
+      "items": {
+        "1": "Text classification",
+        "2": "Object detection",
+        "3": "Speech recognition",
+        "4": "Knowledge graph"
+      },
+      "targets": {
+        "A": "NLP",
+        "B": "Computer Vision",
+        "C": "Speech Processing",
+        "D": "NLP / Knowledge Representation"
+      },
+      "correct_answer": {
+        "1": "A",
+        "2": "B",
+        "3": "C",
+        "4": "D"
+      },
+      "explanation": "Text classification belongs to NLP, object detection belongs to Computer Vision, speech recognition belongs to Speech Processing, and knowledge graph is related to NLP and knowledge representation."
+    },
+    {
+      "id": 58,
+      "domain": "Machine Learning Overview",
+      "type": "drag_and_drop_matching",
+      "question": "Match each algorithm with the correct problem type.",
+      "items": {
+        "1": "Linear Regression",
+        "2": "Logistic Regression",
+        "3": "k-Means",
+        "4": "Random Forest"
+      },
+      "targets": {
+        "A": "Clustering",
+        "B": "Regression",
+        "C": "Classification",
+        "D": "Ensemble learning"
+      },
+      "correct_answer": {
+        "1": "B",
+        "2": "C",
+        "3": "A",
+        "4": "D"
+      },
+      "explanation": "Linear Regression predicts continuous values, Logistic Regression is often used for classification, k-Means performs clustering, and Random Forest is an ensemble method."
+    },
+    {
+      "id": 59,
+      "domain": "Deep Learning Overview",
+      "type": "drag_and_drop_ordering",
+      "question": "Arrange the basic neural network training flow.",
+      "items": {
+        "A": "Update parameters",
+        "B": "Forward propagation",
+        "C": "Calculate loss",
+        "D": "Backpropagation",
+        "E": "Input training data"
+      },
+      "correct_answer": [
+        "E",
+        "B",
+        "C",
+        "D",
+        "A"
+      ],
+      "explanation": "Training starts with input data, then forward propagation generates predictions, the loss is calculated, backpropagation computes gradients, and parameters are updated."
+    },
+    {
+      "id": 60,
+      "domain": "Deep Learning Overview",
+      "type": "drag_and_drop_matching",
+      "question": "Match each deep learning concept with its description.",
+      "items": {
+        "1": "Dropout",
+        "2": "CNN",
+        "3": "RNN",
+        "4": "Attention"
+      },
+      "targets": {
+        "A": "Helps model focus on important parts of input",
+        "B": "Commonly used for image-related tasks",
+        "C": "Regularization technique",
+        "D": "Commonly used for sequence data"
+      },
+      "correct_answer": {
+        "1": "C",
+        "2": "B",
+        "3": "D",
+        "4": "A"
+      },
+      "explanation": "Dropout is regularization, CNN is commonly used for images, RNN is commonly used for sequences, and attention helps models focus on important relationships in input data."
+    }
+  ]
+}

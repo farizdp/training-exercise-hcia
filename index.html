@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HCIA-AI Exam Trainer</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="logo" href="#/">
+        <span class="logo-badge">HCIA</span>
+        <span class="logo-text">AI Exam Trainer</span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#/" class="nav-link" data-route="/">Home</a>
+        <a href="#/exam" class="nav-link" data-route="/exam">Exam</a>
+        <a href="#/practice" class="nav-link" data-route="/practice">Practice</a>
+        <a href="#/review" class="nav-link" data-route="/review">Review</a>
+        <a href="#/flashcards" class="nav-link" data-route="/flashcards">Flashcards</a>
+        <a href="#/stats" class="nav-link" data-route="/stats">Stats</a>
+        <a href="#/study" class="nav-link" data-route="/study">Study Notes</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="main-content" role="main">
+    <div class="loading-state">
+      <div class="loading-spinner"></div>
+      <p>Loading question bank…</p>
+    </div>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
